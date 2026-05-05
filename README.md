@@ -1,2 +1,4 @@
-# eks_terraform_v2
-IAC para criar cluster e Grupo de nós no serviço EKS da AWS
+<img src="https://alexander.holbreich.org/images/headers/kubernetes.jpg">
+
+## Arquivos do Terraform para criar cluster e grupo de nós Aws Eks
+### Versão 2
